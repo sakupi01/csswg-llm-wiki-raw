@@ -3,7 +3,7 @@
   "title": "CSS Color HDR Module Level 1",
   "shortlink": "https://www.w3.org/TR/css-color-hdr-1/",
   "series": "css-color-hdr-1",
-  "snapshot_at": "2026-10-29",
+  "snapshot_at": "2026-11-19",
   "versions": [
     {
       "date": "2024-12-17",
@@ -59,6 +59,27 @@
       "status": "Working Draft",
       "maturity": "WD",
       "uri": "https://www.w3.org/TR/2026/WD-css-color-hdr-1-20261026/",
+      "editor_draft": "https://drafts.csswg.org/css-color-hdr-1/"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "Working Draft",
+      "maturity": "WD",
+      "uri": "https://www.w3.org/TR/2026/WD-css-color-hdr-1-20261112/",
+      "editor_draft": "https://drafts.csswg.org/css-color-hdr-1/"
+    },
+    {
+      "date": "2026-11-16",
+      "status": "Working Draft",
+      "maturity": "WD",
+      "uri": "https://www.w3.org/TR/2026/WD-css-color-hdr-1-20261116/",
+      "editor_draft": "https://drafts.csswg.org/css-color-hdr-1/"
+    },
+    {
+      "date": "2026-11-17",
+      "status": "Working Draft",
+      "maturity": "WD",
+      "uri": "https://www.w3.org/TR/2026/WD-css-color-hdr-1-20261117/",
       "editor_draft": "https://drafts.csswg.org/css-color-hdr-1/"
     }
   ]

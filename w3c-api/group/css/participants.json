@@ -1,5 +1,5 @@
 {
-  "snapshot_at": "2026-11-12",
+  "snapshot_at": "2026-11-19",
   "participations": [
     {
       "title": "Wix.com Ltd.",
@@ -208,6 +208,10 @@
     {
       "title": "Global Cybersecurity Community Forum",
       "href": "https://api.w3.org/participations/49657"
+    },
+    {
+      "title": "Helmut Januschka",
+      "href": "https://api.w3.org/participations/49831"
     }
   ]
 }
