@@ -1,0 +1,16 @@
+{
+  "shortname": "filter-effects-2",
+  "title": "Filter Effects Module Level 2",
+  "shortlink": "https://www.w3.org/TR/filter-effects-2/",
+  "series": "filter-effects-2",
+  "snapshot_at": "2026-11-24",
+  "versions": [
+    {
+      "date": "2026-11-24",
+      "status": "First Public Working Draft",
+      "maturity": "FPWD",
+      "uri": "https://www.w3.org/TR/2026/WD-filter-effects-2-20261124/",
+      "editor_draft": "https://drafts.csswg.org/filter-effects-2/"
+    }
+  ]
+}
