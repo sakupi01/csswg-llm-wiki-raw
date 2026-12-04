@@ -1,5 +1,5 @@
 {
-  "snapshot_at": "2026-11-26",
+  "snapshot_at": "2026-12-04",
   "participations": [
     {
       "title": "Wix.com Ltd.",
@@ -212,6 +212,10 @@
     {
       "title": "Helmut Januschka",
       "href": "https://api.w3.org/participations/49831"
+    },
+    {
+      "title": "Jane Ori",
+      "href": "https://api.w3.org/participations/50033"
     }
   ]
 }

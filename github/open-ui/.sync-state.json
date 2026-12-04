@@ -1,7 +1,7 @@
 {
   "repo": "openui/open-ui",
-  "issues_cursor": "2026-11-24T08:33:45Z",
-  "comments_cursor": "2026-11-23T22:57:32Z",
+  "issues_cursor": "2026-12-02T20:15:18Z",
+  "comments_cursor": "2026-12-01T21:47:05Z",
   "pr_numbers": [
     2,
     4,
@@ -689,7 +689,8 @@
     1537,
     1540,
     1544,
-    1549
+    1549,
+    1552
   ],
-  "last_run": "2026-11-26T08:12:15Z"
+  "last_run": "2026-12-04T01:02:53Z"
 }
