@@ -1,5 +1,5 @@
 {
-  "snapshot_at": "2026-12-04",
+  "snapshot_at": "2026-12-10",
   "participations": [
     {
       "title": "Wix.com Ltd.",
@@ -216,6 +216,10 @@
     {
       "title": "Jane Ori",
       "href": "https://api.w3.org/participations/50033"
+    },
+    {
+      "title": "Rachel Andrew",
+      "href": "https://api.w3.org/participations/50083"
     }
   ]
 }
